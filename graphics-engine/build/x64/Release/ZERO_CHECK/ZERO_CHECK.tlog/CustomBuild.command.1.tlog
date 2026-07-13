@@ -1,0 +1,10 @@
+^D:\PROJECTS\ELVAN SAAR\GRAPHICS-ENGINE\BUILD\CMAKEFILES\5B339EC21639314374C5512ECC3FFDDE\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SD:/Projects/Elvan Saar/graphics-engine" "-BD:/Projects/Elvan Saar/graphics-engine/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "D:/Projects/Elvan Saar/graphics-engine/build/SaarGraphics.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

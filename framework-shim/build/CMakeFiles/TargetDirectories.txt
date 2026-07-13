@@ -1,0 +1,4 @@
+D:/Projects/Elvan Saar/framework-shim/build/CMakeFiles/saar_framework.dir
+D:/Projects/Elvan Saar/framework-shim/build/CMakeFiles/framework_test.dir
+D:/Projects/Elvan Saar/framework-shim/build/CMakeFiles/ALL_BUILD.dir
+D:/Projects/Elvan Saar/framework-shim/build/CMakeFiles/ZERO_CHECK.dir

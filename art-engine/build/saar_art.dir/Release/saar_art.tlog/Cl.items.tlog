@@ -1,0 +1,7 @@
+D:\Projects\Elvan Saar\art-engine\src\dex_parser.c;D:\Projects\Elvan Saar\art-engine\build\saar_art.dir\Release\dex_parser.obj
+D:\Projects\Elvan Saar\art-engine\src\dex_class.c;D:\Projects\Elvan Saar\art-engine\build\saar_art.dir\Release\dex_class.obj
+D:\Projects\Elvan Saar\art-engine\src\interpreter.c;D:\Projects\Elvan Saar\art-engine\build\saar_art.dir\Release\interpreter.obj
+D:\Projects\Elvan Saar\art-engine\src\jni_bridge.c;D:\Projects\Elvan Saar\art-engine\build\saar_art.dir\Release\jni_bridge.obj
+D:\Projects\Elvan Saar\art-engine\src\class_loader.c;D:\Projects\Elvan Saar\art-engine\build\saar_art.dir\Release\class_loader.obj
+D:\Projects\Elvan Saar\art-engine\src\object_model.c;D:\Projects\Elvan Saar\art-engine\build\saar_art.dir\Release\object_model.obj
+D:\Projects\Elvan Saar\art-engine\src\art_runtime.c;D:\Projects\Elvan Saar\art-engine\build\saar_art.dir\Release\art_runtime.obj

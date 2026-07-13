@@ -1,0 +1,10 @@
+^D:\PROJECTS\ELVAN SAAR\ART-ENGINE\BUILD\CMAKEFILES\1474E91B0F5A14ABAAD90DE9D95895CB\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SD:/Projects/Elvan Saar/art-engine" "-BD:/Projects/Elvan Saar/art-engine/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "D:/Projects/Elvan Saar/art-engine/build/saar-art-engine.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

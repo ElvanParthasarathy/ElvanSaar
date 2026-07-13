@@ -1,0 +1,9 @@
+D:\Projects\Elvan Saar\syscall-layer\src\syscall_router.c;D:\Projects\Elvan Saar\syscall-layer\build\saar_syscall_static.dir\Release\syscall_router.obj
+D:\Projects\Elvan Saar\syscall-layer\src\pthread_shim.c;D:\Projects\Elvan Saar\syscall-layer\build\saar_syscall_static.dir\Release\pthread_shim.obj
+D:\Projects\Elvan Saar\syscall-layer\src\mmap_shim.c;D:\Projects\Elvan Saar\syscall-layer\build\saar_syscall_static.dir\Release\mmap_shim.obj
+D:\Projects\Elvan Saar\syscall-layer\src\epoll_shim.c;D:\Projects\Elvan Saar\syscall-layer\build\saar_syscall_static.dir\Release\epoll_shim.obj
+D:\Projects\Elvan Saar\syscall-layer\src\socket_shim.c;D:\Projects\Elvan Saar\syscall-layer\build\saar_syscall_static.dir\Release\socket_shim.obj
+D:\Projects\Elvan Saar\syscall-layer\src\bionic_shim.c;D:\Projects\Elvan Saar\syscall-layer\build\saar_syscall_static.dir\Release\bionic_shim.obj
+D:\Projects\Elvan Saar\syscall-layer\src\binder_shim.c;D:\Projects\Elvan Saar\syscall-layer\build\saar_syscall_static.dir\Release\binder_shim.obj
+D:\Projects\Elvan Saar\syscall-layer\src\filesystem_shim.c;D:\Projects\Elvan Saar\syscall-layer\build\saar_syscall_static.dir\Release\filesystem_shim.obj
+D:\Projects\Elvan Saar\syscall-layer\src\signal_shim.c;D:\Projects\Elvan Saar\syscall-layer\build\saar_syscall_static.dir\Release\signal_shim.obj

@@ -1,0 +1,4 @@
+D:/Projects/Elvan Saar/art-engine/build/CMakeFiles/saar_art.dir
+D:/Projects/Elvan Saar/art-engine/build/CMakeFiles/art_test.dir
+D:/Projects/Elvan Saar/art-engine/build/CMakeFiles/ALL_BUILD.dir
+D:/Projects/Elvan Saar/art-engine/build/CMakeFiles/ZERO_CHECK.dir

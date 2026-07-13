@@ -1,0 +1,10 @@
+^D:\PROJECTS\ELVAN SAAR\FRAMEWORK-SHIM\CMAKELISTS.TXT
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SD:/Projects/Elvan Saar/framework-shim" "-BD:/Projects/Elvan Saar/framework-shim/build" --check-stamp-file "D:/Projects/Elvan Saar/framework-shim/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

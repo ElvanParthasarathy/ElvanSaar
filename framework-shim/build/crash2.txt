@@ -1,0 +1,23 @@
+
++==================================================+
+|  SAAR Framework Shim Test Suite                   |
+|  Android Framework → Windows Bridge               |
++==================================================+
+
+=== SharedPreferences Tests ===
+  TEST: prefs_open                               -> calling saar_prefs_open
+  [DEBUG] saar_prefs_open(test_prefs) start
+  [DEBUG] calloc returned 000001401D8BE070
+  [DEBUG] calling build_prefs_path
+  [DEBUG] build_prefs_path start
+[SAAR-FW] Context initialized: com.whatsapp
+[SAAR-FW]   data: C:\Users\jaipr\AppData\Local\SAAR\data\com.whatsapp
+  [DEBUG] data_dir = FFFFFFFFA48E5170
+
+*** CRASH DETECTED ***
+Exception Code: 0xC0000005
+Fault Address:  00007FF6A48C3C4B
+
+*** CRASH DETECTED ***
+Exception Code: 0xC0000005
+Fault Address:  00007FF6A48C3C4B

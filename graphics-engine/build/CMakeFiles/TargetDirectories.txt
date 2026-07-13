@@ -1,0 +1,4 @@
+D:/Projects/Elvan Saar/graphics-engine/build/CMakeFiles/saar_graphics.dir
+D:/Projects/Elvan Saar/graphics-engine/build/CMakeFiles/graphics_test.dir
+D:/Projects/Elvan Saar/graphics-engine/build/CMakeFiles/ALL_BUILD.dir
+D:/Projects/Elvan Saar/graphics-engine/build/CMakeFiles/ZERO_CHECK.dir

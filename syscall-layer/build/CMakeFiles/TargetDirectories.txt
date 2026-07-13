@@ -1,0 +1,5 @@
+D:/Projects/Elvan Saar/syscall-layer/build/CMakeFiles/saar_syscall.dir
+D:/Projects/Elvan Saar/syscall-layer/build/CMakeFiles/saar_syscall_static.dir
+D:/Projects/Elvan Saar/syscall-layer/build/CMakeFiles/syscall_test.dir
+D:/Projects/Elvan Saar/syscall-layer/build/CMakeFiles/ALL_BUILD.dir
+D:/Projects/Elvan Saar/syscall-layer/build/CMakeFiles/ZERO_CHECK.dir

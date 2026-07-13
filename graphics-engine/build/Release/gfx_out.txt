@@ -1,0 +1,17 @@
+
++==================================================+
+|  SAAR Graphics Engine UI Test Suite               |
++==================================================+
+
+=== Graphics Rendering Test ===
+  TEST: surface_create                           [PASS]
+  TEST: bitmap_create                            [PASS]
+  TEST: canvas_create                            [PASS]
+  -> Visual check: You should see a WhatsApp-style green chat bubble on a beige background.
+  -> Pumping messages for 2 seconds...
+  [PASS]
+
+==================================================
+Results: All tests passed cleanly.
+==================================================
+

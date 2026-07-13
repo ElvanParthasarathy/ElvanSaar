@@ -1,0 +1,13 @@
+﻿MSBuild version 17.14.40+3e7442088 for .NET Framework
+
+  graphics_registry.c
+D:\Projects\Elvan Saar\graphics-engine\src\graphics_registry.c(21,29): error C2039: 'v': is not a member of 'saar_jvalue' [D:\Projects\Elvan Saar\graphics-engine\build\saar_graphics.vcxproj]
+      D:\Projects\Elvan Saar\art-engine\include\saar\object_model.h(41,15):
+      see declaration of 'saar_jvalue'
+  
+D:\Projects\Elvan Saar\graphics-engine\src\graphics_registry.c(25,19): warning C4047: 'initializing': 'saar_class_t *' differs in levels of indirection from 'int' [D:\Projects\Elvan Saar\graphics-engine\build\saar_graphics.vcxproj]
+D:\Projects\Elvan Saar\graphics-engine\src\graphics_registry.c(50,29): error C2039: 'v': is not a member of 'saar_jvalue' [D:\Projects\Elvan Saar\graphics-engine\build\saar_graphics.vcxproj]
+      D:\Projects\Elvan Saar\art-engine\include\saar\object_model.h(41,15):
+      see declaration of 'saar_jvalue'
+  
+D:\Projects\Elvan Saar\graphics-engine\src\graphics_registry.c(54,19): warning C4047: 'initializing': 'saar_class_t *' differs in levels of indirection from 'int' [D:\Projects\Elvan Saar\graphics-engine\build\saar_graphics.vcxproj]
