@@ -1,8 +1,7 @@
 SAAR — Single-App Adaptive Runtime
-Copyright 2026 Elvan Parthasarathy (Elvan Navil)
-https://elvannavil.vercel.app | https://github.com/ElvanParthasarathy/ElvanSaar
+Copyright (C) 2026 Elvan Parthasarathy (Elvan Navil — https://elvannavil.vercel.app)
+Repository: https://github.com/ElvanParthasarathy/ElvanSaar
 
-This work is developed and maintained by Elvan Parthasarathy.
-Under Section 4(d) of the Apache License, Version 2.0, any redistribution or
-Derivative Work must retain a readable copy of this NOTICE attribution in
-distributed source code, documentation, or an interactive About/Credits view.
+This program is free software: you are required to retain copyright notices and
+credit the original author (**Elvan Parthasarathy / Elvan Navil**) under the
+GNU General Public License v3.0.
